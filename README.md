@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi all, I'm AcademicMysticDegu ☕
 
-<!--
-**AcademicMysticDegu/AcademicMysticDegu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer. Thinking in code.
 
-Here are some ideas to get you started:
+**Currently:** Learning Kotlin and Python; Building a bot for personal use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Python & FastAPI` · `C#` · `Rust & WebAssembly` · `Rust` · `Swift & iOS` · `Julia`
+
+**Off-screen:** Big on history. Usually outside when the weather cooperates.
+
+**About me:** Cloud engineer · Kotlin.
+
+Thanks for stopping by!
